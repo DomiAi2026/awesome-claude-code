@@ -95,6 +95,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [MCP Toolbox for Databases](https://github.com/googleapis/mcp-toolbox) - Exposes configured database queries as tools that Claude can call.
 - [Playwright MCP](https://github.com/microsoft/playwright-mcp) - Lets Claude inspect page structure and interact with a browser during UI testing.
 - [Sentry Toolkit](https://github.com/getsentry/toolkit) - Includes an MCP server for investigating application errors and events in Sentry.
+- [SocialMCP](https://getsocialmcp.com/) - Lets Claude Code schedule release updates from a project for X, LinkedIn and Bluesky.
 
 ## Project Workflows
 
