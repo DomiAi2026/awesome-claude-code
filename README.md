@@ -91,6 +91,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 - [AWS MCP Servers](https://github.com/awslabs/mcp) - Offers servers that connect Claude to AWS documentation and cloud development tools.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Lets Claude inspect a running Chrome page and record performance traces.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Gives Claude Code a self-hosted memory server shared with teammates' agents, and flags saved lessons when the code they name changes.
 - [Context7](https://github.com/upstash/context7) - Retrieves library documentation and code examples for the versions used in a project.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Connects Claude to repository files, issues and pull requests on GitHub.
 - [Lazyform](https://lazyform.dev/docs/mcp) - Lets Claude Code create a contact form, connect it to a site and read submitted responses.
