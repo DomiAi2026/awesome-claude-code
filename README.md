@@ -5,6 +5,8 @@
 
 Customize how Claude Code works in your projects. Explore extensions, reusable instructions and guides, and review any third-party code and permissions before installing it.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-claude-code/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
