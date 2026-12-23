@@ -21,6 +21,8 @@ Use these sources for discovery. Verify the specific feature against the publish
 
 ## Submitting a change
 
+Submitting your tool? We appreciate a star if you find this directory valuable. Starring is entirely optional and does not influence acceptance.
+
 1. Search for the tool and its previous names. Choose the section that matches the main task in its quickstart.
 2. Add one product per pull request in alphabetical order. Use a clean HTTPS link with no affiliate codes, redirects through shorteners or tracking parameters.
 3. Write one factual sentence about the task and the result. Avoid rankings, slogans and unsupported claims.
@@ -31,10 +33,10 @@ Use these sources for discovery. Verify the specific feature against the publish
 
 Include your evidence link and the date you checked it in the pull request. You can also [suggest a tool](https://github.com/stackindex/awesome-claude-code/issues/new?template=suggest-a-tool.md) or report a broken link in an issue.
 
-Automated checks cover formatting, duplicates, ordering and links. The maintainer reviews submissions and decides whether to merge. Approval can be required again when the proposed changes are updated.
+The automatic welcome confirms receipt of your pull request. Automated checks cover formatting, duplicates, ordering and links. The maintainer reviews submissions and decides whether to merge. Approval can be required again when the proposed changes are updated.
 
 ## Sponsorship
 
 We offer one short placement above the category index for products relevant to Claude Code users. Each paid placement starts with **Ad** and includes a product name, a direct link and one factual sentence. We review the destination and claims before accepting a placement. Payment covers the placement only. Editorial inclusion and ordering remain independent.
 
-[Ask about availability](https://github.com/stackindex/awesome-claude-code/issues/new?template=sponsorship.yml) with a public product URL and preferred dates. GitHub issues are public. Keep pricing negotiations, billing information and private contact details out of the issue.
+Sponsor through our [PriceKit page](https://pricekit.link/MKe4Ue), then [open a GitHub issue](https://github.com/stackindex/awesome-claude-code/issues/new?template=sponsorship.yml) with your product link and preferred dates. GitHub issues are public. Keep pricing negotiations, billing information and private contact details out of the issue.

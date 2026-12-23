@@ -5,7 +5,9 @@
 
 Customize how Claude Code works in your projects. Explore extensions, reusable instructions and guides, and review any third-party code and permissions before installing it.
 
-> **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-claude-code/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
+[![Sponsor](https://pricekit.link/github/cat/MKe4Ue.svg?text=Sponsor&color=b02968&motion=1)](https://pricekit.link/MKe4Ue)
 
 ## Find a tool
 
@@ -89,6 +91,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 - [AWS MCP Servers](https://github.com/awslabs/mcp) - Offers servers that connect Claude to AWS documentation and cloud development tools.
 - [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp) - Lets Claude inspect a running Chrome page and record performance traces.
+- [ClickHouse Loom](https://github.com/ClickHouse/loom) - Gives Claude Code a self-hosted memory server shared with teammates' agents, and flags saved lessons when the code they name changes.
 - [Context7](https://github.com/upstash/context7) - Retrieves library documentation and code examples for the versions used in a project.
 - [GitHub MCP Server](https://github.com/github/github-mcp-server) - Connects Claude to repository files, issues and pull requests on GitHub.
 - [Lazyform](https://lazyform.dev/docs/mcp) - Lets Claude Code create a contact form, connect it to a site and read submitted responses.
